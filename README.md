@@ -3,7 +3,9 @@
 
 ![CloudSecurityBysecuritydojo](images/logo-1.png)
 
-[YouTube Channel](https://www.youtube.com/@peachycloudsecurity) | [Website](https://peachycloudsecurity.com) | [1:1 Consultations](https://topmate.io/peachycloudsecurity)
+<p align="center">
+  by <a href="https://peachycloudsecurity.com">Anjali &amp; Divyanshu</a> (theshukladuo) at <a href="https://www.youtube.com/@peachycloudsecurity">Peachycloud Security </a>
+</p>
 
 ## General Cloud Security Knowledge
 
