@@ -612,7 +612,9 @@ _Pattern: DP._
 
 ## Reference :pray:
 
-- Additional reference: https://github.com/jassics/security-interview-questions/blob/main/aws-security-interview-questions.md
+- Additional reference:
+  - https://github.com/jassics/security-interview-questions/blob/main/aws-security-interview-questions.md
+  - https://www.practical-devsecops.com
 
 ## About us
 
