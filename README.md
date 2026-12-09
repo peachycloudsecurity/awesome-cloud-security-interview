@@ -19,13 +19,15 @@
   <a href="https://topmate.io/peachycloudsecurity"><img alt="Topmate" src="https://img.shields.io/badge/Topmate-E44332?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/peachycloudsecurity/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://peachycloudsecurity.com"><img alt="Website" src="https://img.shields.io/badge/Website-1f6b3f?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://peachycloudsecurity.com/events"><img alt="Events" src="https://img.shields.io/badge/Events-7b1fa2?style=for-the-badge&logo=googlecalendar&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  Real interview patterns. Cloud, Kubernetes, DevSecOps and security coding.
+  Real interview questions for cloud, Kubernetes, DevSecOps and AI security roles.<br/>
+  <b>Upcoming events and workshops: <a href="https://peachycloudsecurity.com/events">peachycloudsecurity.com/events</a></b>
 </p>
 
-Curated interview question bank for cloud security, platform security, and DevSecOps roles. Questions run from basic concepts to scenario-based design and incident response across AWS, GCP, Azure, managed Kubernetes, and CI/CD pipelines, followed by security-flavoured coding problems mapped to LeetCode patterns.
+Interview questions from basics to scenario-based design across AWS, GCP, Azure, Kubernetes, DevSecOps and AI security, plus security coding problems mapped to LeetCode patterns.
 
 ### Contents
 
