@@ -1,11 +1,42 @@
-# Awesome Cloud Security Interview Questions 2026 :+1:
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
-![CloudSecurityBysecuritydojo](images/logo-1.png)
+<h1 align="center">Awesome Cloud Security Interview Questions 2026</h1>
 
 <p align="center">
   by <a href="https://peachycloudsecurity.com">Anjali &amp; Divyanshu</a> (theshukladuo) at <a href="https://www.youtube.com/@peachycloudsecurity">Peachycloud Security </a>
 </p>
+
+<p align="center">
+  <img src="https://topmate.io/cdn-cgi/image/width=640,quality=90/https://static.topmate.io/4butNtHixUQEEyRVd1jbyU.png" width="280" alt="Peachy Cloud Security, by The Shukla Duo" />
+</p>
+
+<p align="center">
+  <a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge.svg" /></a>
+</p>
+
+<p align="center">
+  <a href="https://peachycloudsecurity.com/training/offensive-container-security"><img alt="Trainings" src="https://img.shields.io/badge/Trainings-f0663d?style=for-the-badge&logo=googleclassroom&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@peachycloudsecurity"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://instagram.com/peachycloudsecurity"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://topmate.io/peachycloudsecurity"><img alt="Topmate" src="https://img.shields.io/badge/Topmate-E44332?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/peachycloudsecurity/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://peachycloudsecurity.com"><img alt="Website" src="https://img.shields.io/badge/Website-1f6b3f?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  Real interview patterns. Cloud, Kubernetes, DevSecOps and security coding.
+</p>
+
+Curated interview question bank for cloud security, platform security, and DevSecOps roles. Questions run from basic concepts to scenario-based design and incident response across AWS, GCP, Azure, managed Kubernetes, and CI/CD pipelines, followed by security-flavoured coding problems mapped to LeetCode patterns.
+
+### Contents
+
+- **General Cloud Security Knowledge** covers basic concepts, advanced scenario-based questions, and compliance.
+- **AWS-Specific Questions** covers attack and defense, then detection and monitoring.
+- **GCP-Specific Questions** and **Azure-Specific Questions** cover each provider's native security services.
+- **Container Security** covers image build, hardening, scanning, signing, and secrets in images.
+- **Cloud (CSP) Managed Kubernetes** covers workload security and types of pod creation.
+- **DevSecOps Interview Questions** covers general DevSecOps, AWS DevSecOps, scenario-based questions, and assignments.
+- **AI Security Interview Questions** covers LLM application security, RAG, model and supply chain security, AI agents and MCP, and scenario-based questions.
+- **Security Coding Interview Questions** covers detection and log analysis, input validation and WAF, cloud, IAM and network graphs, and rules, intervals, bits and risk.
 
 ## General Cloud Security Knowledge
 
@@ -172,6 +203,17 @@
 - An Azure VM is showing signs of compromise. How would you isolate the VM, investigate the issue, and remediate it?
 
 
+## Container Security
+
+- Walk me through your approach to container security, from writing the Dockerfile and building the image through registry storage, deployment, and runtime.
+- How do you harden a Docker image using minimal base images, multi-stage builds, non-root users, read-only filesystems, and restricted Linux capabilities?
+- Why should you pin container images by digest instead of relying only on mutable tags?
+- How do you scan container images for vulnerabilities in CI/CD and keep scanning them after deployment?
+- How do you sign container images and verify the signatures before deployment?
+- How do you keep secrets, build credentials, and unnecessary tools out of container images?
+- How do you handle base image updates and rebuild vulnerable images instead of modifying running containers?
+
+
 ## Cloud (CSP) Managed Kubernetes
 
 #### Kubernetes
@@ -181,6 +223,13 @@
 - What are the most common Kubernetes misconfigurations you see in production?
 - How do you secure communication between services inside a Kubernetes cluster?
 - How do you detect suspicious activity in a Kubernetes cluster at runtime?
+- How does Kubernetes RBAC work, and how do you apply least privilege to users, groups, and service accounts?
+- How would you secure access to the Kubernetes API server and audit cluster activity?
+- How would you enforce Pod Security Standards to block privileged containers, host networking, and unsafe hostPath mounts?
+- How would you implement admission control using Kyverno or OPA Gatekeeper?
+- How would you implement default-deny network policies and restrict east-west traffic between namespaces and workloads?
+- How do you secure Kubernetes Secrets, and why is Base64 encoding not encryption?
+- How do you secure Kubernetes upgrades, node patching, image rescanning, and cluster lifecycle management?
 
 #### Types of Pod Creation:
 - In Kubernetes, what are the different methods for creating pods, and when would you use each method?
@@ -191,12 +240,176 @@
 
 
 
-## DevSecOps Pipeline :
-- What is a DevSecOps pipeline bypass, and how can it occur in a CI/CD environment?
-- Describe the techniques and tools that attackers might use to bypass security controls in a DevSecOps pipeline.
-- How do you ensure the integrity and security of the CI/CD pipeline to prevent bypass attempts?
-- What strategies can you implement to detect and respond to DevSecOps pipeline bypass attempts effectively?
-- Explain how you would conduct a security assessment of a DevSecOps pipeline to identify potential vulnerabilities.
+## DevSecOps Interview Questions
+
+### General DevSecOps
+
+1. What is DevSecOps, and how is it different from DevOps?
+2. What does shift-left security mean? Why do you still need security testing later in the SDLC?
+3. What is the difference between encryption and hashing? Where do you use each?
+4. What are the core principles of DevSecOps? How do automation, continuous security testing, security as code, and shared responsibility fit together?
+5. What is a DevSecOps pipeline bypass, and how can it occur in a CI/CD environment?
+6. What are SPDX and CycloneDX, and when would you use each?
+7. Why does security logging matter in a DevSecOps environment? What should be logged, centralized, protected, and monitored?
+8. How do you set up security champions and help developers adopt secure coding practices?
+9. How do you integrate and automate SAST, DAST, SCA, secrets scanning, IaC scanning, and container image scanning in CI/CD?
+10. How do you add IaC security scanning to pull requests and CI/CD pipelines?
+11. How do you stop secrets from being committed to source control or leaking into build logs and artifacts?
+12. How do you build security requirements into each phase of the SDLC, from requirements and design through deployment and operations, so security is not just a final release-stage check?
+13. Should a failed security scan block the build? How do you set severity thresholds, confidence requirements, exceptions, and remediation SLAs?
+14. How do you handle false positives and pre-existing findings without letting teams bypass security gates?
+15. What is the difference between statically scanning IaC code and evaluating the generated plan? Why would you use both?
+16. How do CI/CD jobs authenticate to cloud providers without storing long-lived access keys?
+17. How do you protect pipeline secrets and restrict access to credentials across development, staging, and production?
+18. How do you manage secrets across source code repositories, CI/CD pipelines, cloud infrastructure, containers, and runtime workloads?
+19. How do you choose between a centralized secrets manager, encrypted configuration storage, and workload identity?
+20. How do you implement secret rotation, short-lived credentials, least privilege, and audit logging?
+21. How do you protect IaC state files, including sensitive values, access permissions, and encryption?
+22. How do you detect and fix configuration drift between declared IaC and deployed infrastructure?
+23. How would you implement policy as code with OPA, Conftest, Sentinel, or similar tools?
+24. How do you build reusable, hardened IaC modules and stop insecure configurations from being copied across environments?
+25. Which metrics would you use to measure whether a DevSecOps program is working?
+26. How do you track security debt and prioritize remediation across multiple engineering teams?
+27. Walk me through a secure CI/CD pipeline. Which security controls do you add at the pre-commit, pull request, build, pre-deployment, deployment, and runtime stages?
+28. How do you secure the CI/CD platform itself: pipeline definitions, build agents, runners, credentials, plugins, and artifacts?
+29. How do you isolate pipeline jobs from each other on shared build agents?
+30. How do you make sure production deployments are approved, traceable, and run with least-privilege identities?
+31. How do you detect and prevent changes made directly in the cloud console that bypass the approved IaC and CI/CD workflow?
+32. Describe the techniques and tools that attackers might use to bypass security controls in a DevSecOps pipeline.
+33. What strategies can you implement to detect and respond to DevSecOps pipeline bypass attempts effectively?
+34. How do you secure artifact repositories and control which package registries developers and build systems can use?
+35. How do you defend against software supply chain attacks such as dependency confusion, typosquatting, compromised dependencies, and compromised build tooling?
+36. How do you implement artifact signing, signature verification, and build provenance?
+37. What are SLSA and in-toto, and how do they help you trust the software build process?
+38. If an attacker compromises a source code repository or a CI/CD runner, how do you stop them from deploying malicious code to production?
+39. Which incident response steps can be automated, and which should need human approval?
+
+### AWS DevSecOps
+
+1. Explain the AWS Shared Responsibility Model. How does the split change across EC2, ECS, EKS, Fargate, and Lambda?
+2. When would you use AWS Secrets Manager, and when would you use Systems Manager Parameter Store?
+3. What role does each of these play: GuardDuty, Security Hub, Inspector, Detective, Macie, AWS Config, CloudTrail, and IAM Access Analyzer?
+4. How would you discover and classify sensitive data stored in S3?
+5. How do you stop users and workloads from deploying resources in unapproved AWS Regions?
+6. How would you scan Terraform and CloudFormation templates for AWS security misconfigurations?
+7. How would you let GitHub Actions or GitLab CI deploy to AWS without storing long-lived AWS access keys?
+8. How would you configure OIDC federation and scope the assumed IAM role to a specific repository, branch, environment, or workflow?
+9. How would you set up automatic secret rotation for RDS credentials and application secrets?
+10. How would you deliver secrets securely to ECS and EKS workloads?
+11. How would you remove static AWS credentials from workloads using IAM roles, IRSA, EKS Pod Identity, or RDS IAM authentication?
+12. How do IRSA and EKS Pod Identity work, and how do they stop workloads from inheriting broad node IAM permissions?
+13. How would you stop pods from accessing EC2 instance metadata and stealing node credentials?
+14. How would you secure Kubernetes Secrets in EKS using envelope encryption with AWS KMS?
+15. How would you use AWS CodeArtifact to control package dependencies and reduce software supply chain risk?
+16. How would you secure AWS CodeBuild, CodePipeline, or any other CI/CD platform running in AWS?
+17. How would you use AWS Organizations and Service Control Policies to enforce organization-wide security guardrails?
+18. How would you set up centralized identity management and federated access across multiple AWS accounts?
+19. How would you set up centralized GuardDuty and Security Hub administration across an AWS Organization?
+20. How would you put preventive and detective controls in place for unencrypted resources, public storage, excessive IAM permissions, and insecure network rules?
+21. How would you isolate CI/CD build and deployment accounts from production workload accounts?
+22. How would you enforce signed container images and trusted registries in EKS?
+23. How would you detect suspicious runtime activity in EKS using GuardDuty Runtime Monitoring or Falco?
+24. How would you design a secure multi-account AWS organization from scratch?
+25. How would you secure an EKS cluster end to end: control plane, identity, RBAC, workloads, network, admission control, runtime, and lifecycle?
+
+### Scenario-Based Questions
+
+1. A developer accidentally pushes a live cloud credential to a public repository. What do you do in the first hour?
+2. A team wants to use a new third-party GitHub Action or CI/CD plugin. What security checks do you run before allowing it?
+3. A Terraform change exposes a management port to the internet. How do you block the deployment, identify the policy violation, and handle an exception request?
+4. A public S3 bucket is found in production. How do you work out whether data was accessed, contain the exposure, and prevent it from happening again?
+5. A security scan starts failing every pull request, and developers want it removed. How do you investigate and improve the pipeline without weakening security?
+6. You find a long-lived cloud access key in a CI/CD variable. How do you rotate it, investigate how it was used, and replace it with a safer authentication method?
+7. A developer needs production access to debug an incident. How do you give controlled access while keeping least privilege, auditability, and time limits?
+8. A critical vulnerability is found just before a production release, and the business wants to ship on schedule. How do you assess the risk, and what do you recommend?
+9. The dependency scanner reports a critical CVE, but the vulnerable function is not reachable from the application. Do you block the build? Explain your decision and what evidence you need.
+10. A scanner reports hundreds of critical and high findings in a legacy application. How do you set a baseline, prioritize remediation, and introduce enforceable gates?
+11. A production resource was changed manually in the cloud console, bypassing IaC. How do you detect the change, assess its impact, and restore the approved configuration?
+12. A cloud resource is publicly accessible, but the IaC repository has no public-access configuration. How do you investigate the mismatch?
+13. A critical CVE is announced in a widely used open-source library. How do you find the affected applications, images, and environments, prioritize by exposure, remediate, and verify the fix?
+14. A container image was clean when it was built, but a new vulnerability is disclosed weeks later. How do you find the affected images, both deployed and stored?
+15. An artifact in the production registry has no verifiable signature or provenance. What do you do before allowing it to run?
+16. A package with an internal name is unexpectedly downloaded from a public registry. How do you investigate it and prevent dependency confusion?
+17. A secret was rotated, but applications keep using the old credential and start failing. How do you design and troubleshoot rotation to avoid outages?
+18. A workload uses a broad cloud role because the team could not get workload identity working. How do you migrate it safely?
+19. A security control generates so many alerts that the operations team ignores them. How do you tune the detection and set clear ownership?
+20. An automated remediation workflow keeps reverting legitimate infrastructure changes. How do you redesign the remediation process to avoid outages?
+21. An IAM policy change unexpectedly grants administrator access. How do you detect, investigate, and revert it?
+22. CloudTrail or GuardDuty has been disabled in a production account. How do you investigate, and how do you stop it from being disabled again?
+23. Security monitoring flags suspicious activity from a workload identity. How do you contain the incident while preserving evidence and working out the blast radius?
+24. GuardDuty reports possible credential exfiltration from an EC2 instance role. How do you contain the instance, revoke access, preserve evidence, investigate the activity in CloudTrail, and prevent it from happening again?
+25. A pipeline runner is compromised. How do you find out whether source code, secrets, build artifacts, or production credentials were exposed?
+26. An attacker modifies a pipeline definition to exfiltrate secrets or deploy an untrusted artifact. Which controls would prevent, detect, and contain this?
+27. How would you introduce DevSecOps in an organization where developers think security is only the security team's job?
+28. Several engineering teams use different CI/CD platforms and security tools. How do you standardize security controls without forcing every team onto the same implementation?
+29. Design a secure DevSecOps process for an organization moving from manual deployments to multiple production releases per day.
+30. Design a secure cloud-native architecture for an application built from APIs, microservices, containers, and managed databases.
+
+### Assignments
+
+1. Write a CI/CD pipeline job that runs secrets scanning, SCA, and container image scanning with appropriate failure conditions.
+2. Write a script that audits IAM users for unused access keys, keys older than a set age, and users without MFA, and produces a machine-readable report.
+3. Show how you handle boto3 pagination, error handling, and cross-account role assumption in an AWS security automation script.
+4. Given a Kubernetes deployment manifest, find the security misconfigurations and propose enforceable admission policies.
+5. Review a sample CI/CD pipeline and find weaknesses in permissions, secrets, untrusted dependencies, build isolation, and artifact integrity.
+6. Write an OPA/Conftest policy that rejects a Terraform plan that creates an unencrypted resource or exposes a management port to the internet.
+7. Write an AWS Config custom rule or a Cloud Custodian policy for an organization-specific security requirement.
+8. Write a Lambda function, triggered by EventBridge when a GuardDuty or Security Hub finding is generated, that shows a safe remediation workflow.
+
+
+## AI Security Interview Questions
+
+### General AI Security
+
+1. How is securing an LLM application different from securing a regular web application?
+2. What is the difference between prompt injection and jailbreaking?
+3. What is indirect prompt injection, and why is it harder to defend against than direct prompt injection?
+4. Name five risks from the OWASP Top 10 for LLM Applications and give a real example of each.
+5. What are the security trade-offs between using a third-party model API and self-hosting a model?
+6. What is data poisoning? How can an attacker poison training data or a RAG knowledge base, and how would you detect it?
+7. What are the main attacks against ML models, such as evasion, model extraction, model inversion, membership inference, and backdoors?
+8. Why can't you simply delete sensitive data from a trained model? What are your options instead?
+9. What is improper output handling? How can LLM output lead to XSS, SQL injection, or command execution?
+10. What techniques do attackers use to bypass an LLM's safety filters?
+11. How do you prevent system prompt leakage, and what should never be placed in a system prompt?
+12. Why is loading an untrusted model file, for example a pickle file, dangerous? What safer options exist?
+13. How do you stop employees from pasting company data into third-party AI websites without pushing them to shadow AI?
+14. How do you stop employees from using personal AI subscriptions on corporate laptops?
+15. How would you discover and inventory the AI models, tools, and third-party AI services already in use across an organization?
+16. What security checks would you run on an LLM chatbot before it goes live?
+17. How would you secure a vector database in an enterprise RAG setup? How do you make sure retrieval respects document permissions?
+18. How do you prevent PII and other sensitive data from leaking during training, fine-tuning, and inference?
+19. How would you design input and output guardrails against prompt injection? Where does each layer fall short?
+20. How do you detect and prevent model extraction through an inference API?
+21. How do you protect an LLM API from denial of service and runaway token costs? Which rate limits would you set?
+22. How would you detect that an AI application is under attack? What would you log and monitor?
+23. What is an AI gateway, and what role does it play in AI security?
+24. How would you red team an enterprise LLM application, what would you measure, and how do you re-test on every model update?
+25. What does an AI-BOM (AI bill of materials) contain beyond a normal software SBOM?
+26. How do you vet a third-party model or dataset, for example from Hugging Face, before using it?
+27. How do you secure the ML pipeline from data collection to deployment, including model artifact integrity and provenance?
+28. What is the difference between agentic and non-agentic AI? Why is securing an AI agent harder than securing a chatbot?
+29. What is tool misuse in an AI agent, and how does least privilege limit it?
+30. When an agent acts on behalf of a user, how do you make sure it cannot do more than that user is allowed to?
+31. How do you secure MCP servers and other agent tool integrations?
+32. What is an MCP gateway, and how does it help secure agent tool access?
+33. What are agent memory poisoning and goal hijacking?
+34. How would you perform a security review of an LLM application, and how would you apply STRIDE to it?
+
+### Scenario-Based Questions
+
+1. Your company's chatbot starts quoting wrong prices. How do you tell whether it is an attack or a bug?
+2. A team wants to fine-tune a model on raw customer emails. Which security and privacy concerns do you raise?
+3. A customer reports that the chatbot showed them another user's data. What do you check first, and how do you handle it as an incident?
+4. Your RAG system starts returning the wrong documents. What security issues could cause this?
+5. Your AI application starts generating inappropriate content in production. What do you do in the first hour?
+6. An LLM feature needs to process credit card numbers or health records. What controls do you add?
+7. Your AI vendor announces a breach. What do you check in your own systems?
+8. An agent that handles payment exceptions reads a document telling it to change a beneficiary's bank details. Which controls should stop this?
+9. Perform a security review of LLM-based kubernetes infrastructure.
+10. Design a secure architecture for an enterprise LLM application with RAG, from user login to model response.
+11. Design a secure execution framework for enterprise AI agents that can call internal tools.
+
 
 ## Security Coding Interview Questions 
 
@@ -394,9 +607,16 @@ k throwaway accounts, n possible thresholds; each lockout burns an account. Min 
 _Pattern: DP._
 
 
+
 ## Reference :pray:
 
 - Additional reference: https://github.com/jassics/security-interview-questions/blob/main/aws-security-interview-questions.md
+
+## About us
+
+- Anjali is a seasoned cloud security engineer, experienced in DevSecOps and Kubernetes security (EKS/GKE) as well as AWS, Azure, and GCP security. She is the founder of Container Security Village and Kubernetes Village, communities dedicated to enhancing cloud-native security. As the project lead for OWASP EKS Goat, she focuses on AWS EKS security research and hands-on exploitation paths. Anjali is a recognized AWS Community Builder and actively shares her research through her YouTube channel, @peachycloudsecurity. Her extensive speaking history includes Blackhat USA, Black Hat Spring USA, Black Hat Europe, Nullcon, Seasides Goa, BSides Bangalore, CSA Bangalore, and C0c0n. She has also contributed to the community by volunteering at Cloud Village at DEF CON and various BSides events globally. Reach out at peachycloudsecurity[dot]com
+
+- Divyanshu is a Staff Security Engineer, experienced in Cloud Security, Kubernetes Security, DevSecOps, Web Application Pentesting, and Threat Modelling. Reported multiple vulnerabilities to companies like Airbnb, Google, Microsoft, AWS, Apple, Amazon, Samsung, Zomato, Xiaomi, Alibaba, Opera, Protonmail, Mobikwik, etc, and received CVE-2019-8727 CVE-2019-16918, CVE-2019-12278, CVE-2019-14962 for reporting issues. Currently co-lead of OWASP EKS Goat, OWASP GKE Goat, Author of Burp-o-mation and very-vulnerable-serverless application. Also part of AWS Community Builder for security and Defcon Cloud Village crew member 2020/2021/2022. Delivered talks at events like Blackhat USA, Europe, Seasides, C0c0n, Nullcon, Brucon, BSides Bangalore and BSides Ahmedabad. Also winner of "Cybersecurity samurai 2023" at BSides Bangalore 2023 & "Cloud Security Champion" at CSA Bangalore 2023. Reach out at peachycloudsecurity[dot]com
 
 ## License
 
@@ -404,27 +624,34 @@ GPL-3.0. See LICENSE file for details.
 
 ## Disclaimer
 
-This document, associated website, apps, scanner and results are provided strictly for educational purposes, independently authored and not endorsed by the author's employers or any corporate entity, provided without warranties or guarantees, with no liability accepted for misuse or misapplication. Chatgpt & Gemini has been used to modify as well reframe the questions based on real life patterns.
+- This document, associated website, apps, scanner and results are provided strictly for educational purposes.
 
+    - <b>This content is provided by the authors independently and is not endorsed by their employers or any other corporate entity. The content does not necessarily reflect the views or policies of any company or professional organization associated with the authors.</b>
 
-## Peachycloud Security
+- **Usage of Material**: The material is provided without warranties or guarantees. Readers are responsible for how they apply the questions, answers, or methods discussed.
 
-Hands-On Multi-Cloud & Cloud-Native Security Education
+- **Liability**: The authors, their employers, and any affiliated companies are not liable for any misuse or misapplication of the information provided.
 
-Created by The Shukla Duo (Anjali & Divyanshu), this tool is part of our mission to make cloud security accessible through practical, hands-on learning. We specialize in AWS, GCP, Kubernetes security, and DevSecOps practices.
+- **References**: ChatGPT & Gemini have been used to modify as well as reframe the questions based on real life patterns.
 
-### Learn & Grow
+### Contact: **[Peachycloud Security](https://peachycloudsecurity.com)**
 
-Explore our educational content and training programs:
+## Follow us
 
-[YouTube Channel](https://www.youtube.com/@peachycloudsecurity) | [Website](https://peachycloudsecurity.com) | [1:1 Consultations](https://topmate.io/peachycloudsecurity)
+- ▶️ YouTube: [youtube.com/@peachycloudsecurity](https://www.youtube.com/@peachycloudsecurity)
+- 📸 Instagram: [instagram.com/peachycloudsecurity](https://instagram.com/peachycloudsecurity)
+- 💼 LinkedIn: [linkedin.com/in/peachycloudsecurity](https://www.linkedin.com/in/peachycloudsecurity/)
+- 🌐 Website: [peachycloudsecurity.com](https://peachycloudsecurity.com)
+- 🤝 Topmate: [topmate.io/peachycloudsecurity](https://topmate.io/peachycloudsecurity)
 
-Learn cloud security through hands-on labs, real-world scenarios, and practical tutorials covering GCP & AWS, GKE & EKS, Kubernetes, Containers, DevSecOps, and Threat Modeling.
+## 💝 Support the Project
 
-### Support Our Work
+Your support helps us maintain and improve this question bank, create more educational content, and continue building open-source security resources for the community.
 
-- If this tool helps you secure your infrastructure, consider supporting our educational mission:
+**Ways to Support:**
+- **Subscribe on YouTube** - [youtube.com/@peachycloudsecurity](https://www.youtube.com/@peachycloudsecurity)
+- **Sponsor via GitHub** - [GitHub Sponsors](https://github.com/sponsors/peachycloudsecurity)
+- **Explore Learning Resources** - Access additional tutorials, walkthroughs, and hands-on labs at [peachycloudsecurity.com](https://peachycloudsecurity.com)
+- **Connect & Learn** - Connect with us via [Topmate](https://topmate.io/peachycloudsecurity)
 
-[Sponsor on GitHub](https://github.com/sponsors/peachycloudsecurity)
-
-- Your support helps us create more free educational content and security tools for the community.
+> **Looking for personalized guidance?** Get one-on-one mentorship, interview prep, or custom training sessions through our [Topmate](https://topmate.io/peachycloudsecurity) platform.
