@@ -27,7 +27,7 @@
   <b>Upcoming events and workshops: <a href="https://peachycloudsecurity.com/events">peachycloudsecurity.com/events</a></b>
 </p>
 
-Interview questions across AWS, GCP, Azure, Kubernetes, DevSecOps and AI security, plus security coding problems mapped to LeetCode patterns.
+Interview questions across AWS, GCP, Azure, Kubernetes, DevSecOps and AI security, plus security coding problems mapped to DSA.
 
 ### Contents
 
